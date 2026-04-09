@@ -1,0 +1,24 @@
+{
+    "airun.settings": {
+        "workspaceId": "0e5aed1c-6e95-4165-8c1c-82fb9d59c75e"
+    },
+    "claudeCode.environmentVariables": [
+        {
+            "name": "ANTHROPIC_LOG",
+            "value": "debug"
+        },
+        {
+            "name": "ANTHROPIC_BASE_URL",
+            "value": "http://localhost:57299"
+        },
+        {
+            "name": "ANTHROPIC_AUTH_TOKEN",
+            "value": "dummy"
+        },
+        {
+            "name": "NO_PROXY",
+            "value": "localhost,127.0.0.1"
+        }
+    ],
+    "claudeCode.disableLoginPrompt": true
+}
